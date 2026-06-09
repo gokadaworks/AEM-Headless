@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/aemheadless",
+        "create path (nt:unstructured) /content/dam/aemheadless/jcr:content",
+        "set properties on /content/dam/aemheadless/jcr:content\n  set cq:conf{String} to /conf/aemheadless\n  set jcr:title{String} to \"AEM Headless\"\nend"
+    ]
+}

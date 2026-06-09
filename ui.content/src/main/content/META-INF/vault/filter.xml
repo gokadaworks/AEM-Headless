@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/aemheadless" mode="merge"/>
+    <filter root="/content/aemheadless" mode="merge"/>
+    <filter root="/content/dam/aemheadless" mode="merge">
+        <exclude pattern="/content/dam/aemheadless/(/.*)?"/>
+        <include pattern="/content/dam/aemheadless/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/aemheadless/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/aemheadless" mode="merge"/>
+</workspaceFilter>
